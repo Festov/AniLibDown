@@ -23,17 +23,17 @@
 ## Скриншоты
 
 <p align="center">
-  <img src="docs/screenshots/catalog.jpg" width="240" alt="Каталог" />
-  <img src="docs/screenshots/release-detail.jpg" width="240" alt="Карточка тайтла" />
-  <img src="docs/screenshots/episodes.jpg" width="240" alt="Список серий" />
+  <img src="docs/screenshots/catalog-20261201.jpg" width="240" alt="Каталог" />
+  <img src="docs/screenshots/release-detail-20261201.jpg" width="240" alt="Карточка тайтла" />
+  <img src="docs/screenshots/episodes-20261201.jpg" width="240" alt="Список серий" />
 </p>
 <p align="center">
-  <img src="docs/screenshots/schedule.jpg" width="240" alt="Расписание" />
-  <img src="docs/screenshots/downloads.jpg" width="240" alt="Загрузки" />
-  <img src="docs/screenshots/collection.jpg" width="240" alt="Коллекция" />
+  <img src="docs/screenshots/schedule-20261201.jpg" width="240" alt="Расписание" />
+  <img src="docs/screenshots/downloads-20261201.jpg" width="240" alt="Загрузки" />
+  <img src="docs/screenshots/collection-20261201.jpg" width="240" alt="Коллекция" />
 </p>
 <p align="center">
-  <img src="docs/screenshots/player.jpg" width="720" alt="Плеер" />
+  <img src="docs/screenshots/player-20261201.jpg" width="720" alt="Плеер" />
 </p>
 
 ## Установка на iPhone
